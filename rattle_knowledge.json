@@ -1013,5 +1013,8 @@
   "last_techcrunch_rss_digest_v9_error": null,
   "last_techcrunch_rss_digest_v10_url": "https://termbin.com/9xgo\n\u0000",
   "last_techcrunch_rss_digest_v10_timestamp": "2026-11-28T05:40:13.214648+00:00",
-  "last_techcrunch_clean_pulse_error": "403 Client Error: Forbidden for url: https://techcrunch.com/feed/"
+  "last_techcrunch_clean_pulse_error": "403 Client Error: Forbidden for url: https://techcrunch.com/feed/",
+  "last_ars_technica_dispatch_v6_url": "https://termbin.com/wa7zz\n\u0000",
+  "last_ars_technica_dispatch_v6_timestamp": "2026-12-04T20:08:35.613319+00:00",
+  "last_ars_technica_dispatch_v6_error": null
 }
