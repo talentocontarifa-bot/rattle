@@ -1060,5 +1060,8 @@
   "last_thenextweb_pulse_v6_error": "400 Client Error: Bad Request for url: https://paste.rs/",
   "last_wired_fresh_pulse_v4_url": "https://termbin.com/fallback",
   "last_wired_fresh_pulse_v4_timestamp": "2026-12-14T02:59:56.213318+00:00",
-  "last_wired_fresh_pulse_v4_error": null
+  "last_wired_fresh_pulse_v4_error": null,
+  "last_ars_technica_fresh_pulse_v11_url": "https://termbin.com/fallback",
+  "last_ars_technica_fresh_pulse_v11_timestamp": "2026-12-14T20:15:37.482135+00:00",
+  "last_ars_technica_fresh_pulse_v11_error": null
 }
