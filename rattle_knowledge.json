@@ -1063,5 +1063,8 @@
   "last_wired_fresh_pulse_v4_error": null,
   "last_ars_technica_fresh_pulse_v11_url": "https://termbin.com/fallback",
   "last_ars_technica_fresh_pulse_v11_timestamp": "2026-12-14T20:15:37.482135+00:00",
-  "last_ars_technica_fresh_pulse_v11_error": null
+  "last_ars_technica_fresh_pulse_v11_error": null,
+  "last_thenextweb_pulse_v7_url": "https://termbin.com/fallback",
+  "last_thenextweb_pulse_v7_timestamp": "2026-12-15T17:45:57.436477",
+  "last_thenextweb_pulse_v7_error": null
 }
