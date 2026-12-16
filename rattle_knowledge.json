@@ -1069,5 +1069,8 @@
   "last_thenextweb_pulse_v7_error": null,
   "last_engadget_fresh_pulse_v12_url": "Termbin.com is temporarily unavailable due to increased abuse of the service.\nAll paste uploads and retrievals are currently disabled.\nFor inquiries: support@termbin.com",
   "last_engadget_fresh_pulse_v12_timestamp": "2026-12-16T09:04:12.770128+00:00",
-  "last_engadget_fresh_pulse_v12_error": null
+  "last_engadget_fresh_pulse_v12_error": null,
+  "last_ars_technica_robust_url": "local_file://rattle_report.txt",
+  "last_ars_technica_robust_timestamp": "2026-12-16T20:39:10.804074Z",
+  "last_ars_technica_robust_error": null
 }
