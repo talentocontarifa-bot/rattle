@@ -1,7 +1,7 @@
 {
-  "last_pulse": "2026-12-20T16:35:16.492517+00:00",
-  "status": "Reporte Obscura Pulse v13.2 generado con \u00e9xito",
-  "items_count": 3,
+  "last_pulse": "2026-12-20T22:59:34.546556+00:00",
+  "status": "Reporte Obscura Pulse v13.3 generado con \u00e9xito",
+  "items_count": 4,
   "history": [
     {
       "version": "v12",
@@ -16,6 +16,11 @@
     {
       "version": "v13.2",
       "timestamp": "2026-12-20T16:35:16.492517+00:00",
+      "status": "success"
+    },
+    {
+      "version": "v13.3",
+      "timestamp": "2026-12-20T22:59:34.546556+00:00",
       "status": "success"
     }
   ]
